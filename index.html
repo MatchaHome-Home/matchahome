@@ -27,20 +27,21 @@ img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
-h1{font-size:clamp(2.3rem,6.5vw,4rem);max-width:15ch}
-h2{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:.5rem}
-h3{font-size:1.1rem}
-section{padding:clamp(48px,8vw,88px) 0}
-.lead{color:var(--mute);max-width:60ch}
-.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--brand);color:var(--brand);font-size:.95rem;white-space:nowrap}
+h1{font-size:clamp(2.6rem,7vw,4.2rem);max-width:14ch}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:.6rem}
+h3{font-size:1.15rem}
+section{padding:clamp(56px,9vw,100px) 0}
+.lead{color:var(--mute);max-width:58ch;font-size:1.05rem}
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--brand);color:var(--brand);font-size:1rem;white-space:nowrap;transition:all .15s ease}
 .btn.pri{background:var(--brand);color:var(--on-brand)}
+.btn.pri:hover{filter:brightness(1.08)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
-.bar{background:var(--tint);text-align:center;font-size:.85rem;padding:.5rem 16px}
+.bar{background:var(--tint);text-align:center;font-size:.85rem;padding:.55rem 16px}
 .bar a{font-weight:600}
-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-.nav{display:flex;align-items:center;gap:20px;height:64px}
-.logo img{height:34px;width:auto}
-.links{display:flex;gap:28px;margin-left:auto}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;gap:20px;height:68px}
+.logo img{height:36px;width:auto}
+.links{display:flex;gap:32px;margin-left:auto}
 .links a{text-decoration:none;font-size:.95rem;color:var(--mute);font-weight:500}
 .links a:hover{color:var(--ink)}
 .links .m{display:none}
@@ -54,57 +55,55 @@ header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 9
 .links a{padding:15px 0;font-size:1.05rem;border-bottom:1px solid var(--line)}
 .links a:last-child{border:0}
 .links .m{display:block}}
-.hero{padding:clamp(48px,9vw,110px) 0 clamp(32px,6vw,56px)}
-.hero p{margin:1.1rem 0 1.7rem;font-size:1.1rem}
+.hero{padding:clamp(64px,11vw,120px) 0 clamp(40px,7vw,64px)}
+.hero p{margin:1.2rem 0 2rem;font-size:1.15rem}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.trust{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:2rem;font-size:.9rem;color:var(--mute)}
+.trust{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:2.4rem;font-size:.9rem;color:var(--mute)}
 .trust span:before{content:"✓ ";color:var(--brand);font-weight:700}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.3rem}
-.chips span{background:var(--surface);border:1px solid var(--line);padding:.5rem 1rem;border-radius:999px;font-size:.95rem}
-.grid{display:grid;gap:0 48px;grid-template-columns:repeat(2,1fr);margin-top:1.8rem}
-.item{padding:18px 0;border-top:1px solid var(--line)}
-.item p{color:var(--mute);font-size:.95rem;margin-top:.2rem}
+.grid{display:grid;gap:0 48px;grid-template-columns:repeat(2,1fr);margin-top:2rem}
+.item{padding:20px 0;border-top:1px solid var(--line)}
+.item p{color:var(--mute);font-size:.95rem;margin-top:.25rem}
 .band{background:var(--tint)}
 .band .item{border-color:color-mix(in srgb,var(--ink) 16%,transparent)}
-.note{font-size:.85rem;color:var(--mute);margin-top:1.4rem;max-width:70ch}
-.steps{display:grid;gap:28px;grid-template-columns:repeat(3,1fr);margin-top:1.8rem;counter-reset:s}
-.steps div:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:var(--on-brand);font-weight:600;margin-bottom:12px}
-.steps p{color:var(--mute);font-size:.95rem;margin-top:.2rem}
-.plans{display:grid;gap:20px;grid-template-columns:repeat(2,1fr);margin-top:1.8rem;max-width:780px}
-.plan{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}
+.note{font-size:.85rem;color:var(--mute);margin-top:1.6rem;max-width:70ch}
+.steps{display:grid;gap:32px;grid-template-columns:repeat(3,1fr);margin-top:2rem;counter-reset:s}
+.steps div:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--on-brand);font-weight:600;margin-bottom:14px}
+.steps p{color:var(--mute);font-size:.95rem;margin-top:.3rem}
+.plans{display:grid;gap:20px;grid-template-columns:repeat(2,1fr);margin-top:2rem;max-width:780px}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px}
 .plan.plus{border:2px solid var(--brand)}
-.price{font:600 2rem Fraunces,Georgia,serif;margin:.2rem 0 1rem}
-.plan ul{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;gap:.5rem;font-size:.95rem}
+.price{font:600 2.1rem Fraunces,Georgia,serif;margin:.2rem 0 1rem}
+.plan ul{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.55rem;font-size:.95rem}
 .plan li:before{content:"✓ ";color:var(--brand);font-weight:700}
 .tag{font-size:.85rem;color:var(--mute);margin:-.6rem 0 1rem}
-.split{display:grid;gap:40px;grid-template-columns:1fr 1fr;align-items:center}
+.split{display:grid;gap:48px;grid-template-columns:1fr 1fr;align-items:center}
 .split img{border-radius:18px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--tint)}
 .split.rev img{order:2}
-.split .item:first-of-type{margin-top:1.2rem}
-details{border-top:1px solid var(--line);padding:16px 0}
+.split .item:first-of-type{margin-top:1.4rem}
+details{border-top:1px solid var(--line);padding:18px 0}
 details:last-of-type{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:28px}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";color:var(--brand);font-size:1.4rem;line-height:1}
 details[open] summary:after{content:"–"}
-details p{color:var(--mute);margin-top:.6rem;max-width:68ch}
-.faq{margin-top:1.6rem}
+details p{color:var(--mute);margin-top:.7rem;max-width:68ch}
+.faq{margin-top:1.8rem}
 .final{background:var(--brand);color:var(--on-brand);text-align:center}
-.final p{margin:.4rem 0 1.4rem}
+.final p{margin:.5rem 0 1.6rem}
 .final .btn{background:var(--on-brand);color:var(--brand);border-color:var(--on-brand)}
-footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;color:var(--mute)}
-.fcols{display:grid;gap:28px;grid-template-columns:repeat(3,1fr);margin-bottom:28px}
+footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.9rem;color:var(--mute)}
+.fcols{display:grid;gap:28px;grid-template-columns:repeat(3,1fr);margin-bottom:32px}
 .fcols h4{font:600 .95rem "DM Sans",sans-serif;color:var(--ink);margin-bottom:.5rem}
 .fcols a{display:block;text-decoration:none;padding:4px 0}
 .fine{font-size:.8rem;max-width:80ch}
-@media(max-width:800px){.split{grid-template-columns:1fr;gap:24px}.split.rev img{order:0}}
+@media(max-width:800px){.split{grid-template-columns:1fr;gap:28px}.split.rev img{order:0}}
 @media(max-width:700px){.grid,.steps,.plans{grid-template-columns:1fr}}
-@media(max-width:560px){.fcols{grid-template-columns:1fr 1fr}.btn{padding:.65rem 1.1rem}}
+@media(max-width:560px){.fcols{grid-template-columns:1fr 1fr}.btn{padding:.75rem 1.3rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="bar">Early adopters get 60 days of Plus free. <a href="https://matcha-home-app.vercel.app">Join now</a></div>
+<div class="bar">Early adopters get 60 days of Plus free. <a href="https://matcha-home-app.vercel.app/signup?role=client">Join now</a></div>
 <header>
 <div class="wrap nav">
 <a class="logo" href="#top" aria-label="Matcha Home home"><img src="logo.png" alt="Matcha Home"></a>
@@ -114,7 +113,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;colo
 </nav>
 <div class="acts">
 <a class="login" href="https://matcha-home-app.vercel.app">Log in</a>
-<a class="btn pri" href="https://matcha-home-app.vercel.app">Find help</a>
+<a class="btn pri" href="https://matcha-home-app.vercel.app/signup?role=client">Find help</a>
 <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="links">☰</button>
 </div>
 </div>
@@ -124,36 +123,11 @@ footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;colo
 <section class="hero"><div class="wrap">
 <h1>Flexible support for the whole house</h1>
 <p class="lead">Matcha Home connects families with independent Pros for childcare, household help, parent support, and simple errands. Build your circle of trusted helpers. No long-term contracts.</p>
-<div class="cta"><a class="btn pri" href="https://matcha-home-app.vercel.app">Find help</a><a class="btn" href="https://matcha-home-app.vercel.app">Become a Pro</a></div>
-<div class="trust"><span>ID Verified Pros</span><span>LiveScan Available</span><span>Real Reviews</span><span>Local to Granite Bay</span></div>
-<h2 style="margin-top:3.2rem;font-size:1.3rem">What would you do with a little more time?</h2>
-<div class="chips"><span>Finish your coffee while it’s still hot</span><span>Get in a real workout</span><span>Spend one-on-one time with your oldest</span><span>Actually read a book</span><span>Go out to dinner</span><span>Do absolutely nothing</span></div>
-</div></section>
-
-<section id="services" style="padding-top:24px"><div class="wrap">
-<h2>What Pros can help with</h2>
-<div class="grid">
-<div class="item"><h3>Childcare</h3><p>Playtime, homework help, snacks, and backup care for date nights or after school.</p></div>
-<div class="item"><h3>House refresh</h3><p>Tidying, organizing, and getting the home ready for tomorrow.</p></div>
-<div class="item"><h3>Laundry &amp; dishes</h3><p>Folding, putting away, and keeping the kitchen manageable.</p></div>
-<div class="item"><h3>Simple meal prep</h3><p>Washing produce, simple meals, and kitchen resets.</p></div>
-<div class="item"><h3>Errands</h3><p>Grocery pickup, package returns, or other small local runs.</p></div>
-<div class="item"><h3>Party help</h3><p>Extra hands when you’re hosting.</p></div>
-<div class="item"><h3>Parent Support</h3><p>Non-medical help for families living with aging parents. Conversation, company, light household tasks, and peace of mind while you step away.</p></div>
+<div class="cta">
+<a class="btn pri" href="https://matcha-home-app.vercel.app/signup?role=client">Find help</a>
+<a class="btn" href="https://matcha-home-app.vercel.app/signup?role=pro">Become a Pro</a>
 </div>
-<p class="note">Pros are independent contractors. You contract directly with them. Matcha Home facilitates the connection. Parent Support is non-medical support for family caregivers.</p>
-</div></section>
-
-<section id="bundles" class="band"><div class="wrap">
-<h2>Household Bundles</h2>
-<p class="lead">One Pro. One booking. Your whole evening handled.</p>
-<div class="grid">
-<div class="item"><h3>After-School Reset</h3><p>Snack, homework help, and a quick tidy. Typically 2–3 hours.</p></div>
-<div class="item"><h3>Date Night Plus</h3><p>Childcare, kids’ dinner, dishes, and bedtime. Typically 3–4 hours.</p></div>
-<div class="item"><h3>Sunday Reset</h3><p>Laundry, simple meal prep, and a kitchen reset. Typically 2–3 hours.</p></div>
-<div class="item"><h3>Party Helper</h3><p>Setup, keeping kids busy, and cleanup. Typically 3–4 hours.</p></div>
-</div>
-<p class="note">Pros set their own rates. Bundles are suggested task combinations only.</p>
+<div class="trust"><span>ID verified Pros</span><span>LiveScan available</span><span>Real reviews</span><span>Local to Granite Bay</span></div>
 </div></section>
 
 <section id="how"><div class="wrap">
@@ -166,20 +140,20 @@ footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;colo
 </div>
 </div></section>
 
-<section id="pricing" class="band"><div class="wrap">
-<h2>Lite &amp; Plus</h2>
-<p class="lead">Start free. Upgrade when you want more.</p>
-<div class="plans">
-<div class="plan"><h3>Lite</h3><div class="price">Free</div>
-<ul><li>Search and message Pros</li><li>Book help</li><li>Save to Your Circle</li></ul>
-<a class="btn" href="https://matcha-home-app.vercel.app">Join now</a></div>
-<div class="plan plus"><h3>Plus</h3><div class="price">$9/mo</div><p class="tag">60 days free for early adopters</p>
-<ul><li>Everything in Lite</li><li>See Available Now Pros</li><li>Instant Book</li><li>Priority support</li></ul>
-<a class="btn pri" href="https://matcha-home-app.vercel.app">Join now</a></div>
+<section id="services"><div class="wrap">
+<h2>What Pros can help with</h2>
+<div class="grid">
+<div class="item"><h3>Childcare</h3><p>Playtime, homework help, snacks, and backup care for date nights or after school.</p></div>
+<div class="item"><h3>House refresh</h3><p>Tidying, organizing, and getting the home ready for tomorrow.</p></div>
+<div class="item"><h3>Laundry &amp; dishes</h3><p>Folding, putting away, and keeping the kitchen manageable.</p></div>
+<div class="item"><h3>Simple meal prep</h3><p>Washing produce, simple meals, and kitchen resets.</p></div>
+<div class="item"><h3>Errands</h3><p>Grocery pickup, package returns, or other small local runs.</p></div>
+<div class="item"><h3>Parent Support</h3><p>Non-medical help for families living with aging parents. Conversation, company, light household tasks, and peace of mind while you step away.</p></div>
 </div>
+<p class="note">Popular bundles: After-School Reset · Date Night Plus · Sunday Reset · Party Helper. Pros set their own rates. Bundles are suggested task combinations only. Parent Support is non-medical.</p>
 </div></section>
 
-<section id="circle"><div class="wrap split">
+<section id="circle" class="band"><div class="wrap split">
 <img src="circle.jpg" alt="Family with a trusted helper" loading="lazy">
 <div>
 <h2>Build Your Circle</h2>
@@ -190,6 +164,20 @@ footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;colo
 </div>
 </div></section>
 
+<section id="pricing"><div class="wrap">
+<h2>Lite &amp; Plus</h2>
+<p class="lead">Start free. Upgrade when you want more.</p>
+<div class="plans">
+<div class="plan"><h3>Lite</h3><div class="price">Free</div>
+<ul><li>Search and message Pros</li><li>Book help</li><li>Save to Your Circle</li></ul>
+<a class="btn" href="https://matcha-home-app.vercel.app/signup?role=client">Get started</a></div>
+<div class="plan plus"><h3>Plus</h3><div class="price">$19/mo</div><p class="tag">or $149/year · 60 days free for early adopters</p>
+<ul><li>Everything in Lite</li><li>See Available Now Pros</li><li>Instant Book</li><li>Priority support</li></ul>
+<a class="btn pri" href="https://matcha-home-app.vercel.app/signup?role=client">Start free trial</a></div>
+</div>
+<p class="note">Matcha Home charges a 10% service fee on Instant Bookings. You pay the Pro directly for all other bookings.</p>
+</div></section>
+
 <section class="band"><div class="wrap">
 <h2>Become a Matcha Pro</h2>
 <p class="lead">Set your own rates, choose your hours, and work with families. You’re an independent contractor.</p>
@@ -198,7 +186,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;colo
 <div><h3>Get paid directly</h3><p>Clients pay you directly. You keep the majority of each booking.</p></div>
 <div><h3>Build your clients</h3><p>Families can add you to their Circle and rebook you.</p></div>
 </div>
-<div class="cta" style="margin-top:1.8rem"><a class="btn pri" href="https://matcha-home-app.vercel.app">Become a Pro</a></div>
+<div class="cta" style="margin-top:2rem"><a class="btn pri" href="https://matcha-home-app.vercel.app/signup?role=pro">Become a Pro</a></div>
 </div></section>
 
 <section id="referral"><div class="wrap split rev">
@@ -211,12 +199,22 @@ footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;colo
 </div>
 </div></section>
 
-<section id="faq" style="padding-top:24px"><div class="wrap">
+<section id="referral-code" style="padding-top:32px"><div class="wrap">
+  <h2>Have a referral code?</h2>
+  <p class="lead">Enter a valid code. We’ll check it and save it for when you sign up.</p>
+  <form id="refForm" style="margin-top:1.4rem;display:flex;gap:10px;max-width:420px;flex-wrap:wrap">
+    <input type="text" id="refInput" placeholder="Enter code" maxlength="12" style="flex:1;padding:.75rem 1.1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;min-width:180px;background:var(--surface);color:var(--ink)" autocomplete="off">
+    <button type="submit" class="btn pri" id="refBtn">Apply code</button>
+  </form>
+  <p id="refMsg" style="margin-top:.8rem;font-size:.9rem;color:var(--mute)"></p>
+</div></section>
+
+<section id="faq" style="padding-top:32px"><div class="wrap">
 <h2>FAQ</h2>
 <div class="faq">
 <details><summary>How does Matcha Home work?</summary><p>We connect families with independent Pros. You hire the Pro directly. We provide the tools.</p></details>
 <details><summary>Are Pros employees?</summary><p>No. Pros are independent contractors. Families contract directly with them.</p></details>
-<details><summary>How do payments work?</summary><p>You pay the Pro directly. Matcha Home charges a small service fee on completed bookings.</p></details>
+<details><summary>How do payments work?</summary><p>You pay the Pro directly. Matcha Home charges a 10% service fee on Instant Bookings.</p></details>
 <details><summary>What is Parent Support?</summary><p>Non-medical help for families living with aging parents. A Pro can offer company, conversation, light household tasks, and peace of mind while you’re out. Pros do not provide medical care, medication management, or hands-on personal care.</p></details>
 <details><summary>Can I book just once?</summary><p>Yes. Book for a single evening, a few hours, or ongoing support.</p></details>
 </div>
@@ -225,14 +223,14 @@ footer{border-top:1px solid var(--line);padding:40px 0 32px;font-size:.9rem;colo
 <section class="final"><div class="wrap">
 <h2>Launching in Granite Bay</h2>
 <p>Early adopters get 60 days of Plus free.</p>
-<a class="btn" href="https://matcha-home-app.vercel.app">Join now</a>
+<a class="btn" href="https://matcha-home-app.vercel.app/signup?role=client">Find help</a>
 </div></section>
 </main>
 
 <footer><div class="wrap">
 <div class="fcols">
-<div><h4>Explore</h4><a href="#how">How it works</a><a href="#services">Services</a><a href="#bundles">Bundles</a><a href="#pricing">Lite &amp; Plus</a><a href="#circle">Your Circle</a><a href="#faq">FAQ</a></div>
-<div><h4>Get started</h4><a href="https://matcha-home-app.vercel.app">Find help</a><a href="https://matcha-home-app.vercel.app">Become a Pro</a><a href="#referral">Refer &amp; Earn</a></div>
+<div><h4>Explore</h4><a href="#how">How it works</a><a href="#services">Services</a><a href="#pricing">Lite &amp; Plus</a><a href="#circle">Your Circle</a><a href="#faq">FAQ</a></div>
+<div><h4>Get started</h4><a href="https://matcha-home-app.vercel.app/signup?role=client">Find help</a><a href="https://matcha-home-app.vercel.app/signup?role=pro">Become a Pro</a><a href="#referral">Refer &amp; Earn</a></div>
 <div><h4>Legal</h4><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="pro-agreement.html">Pro Agreement</a></div>
 </div>
 <p class="fine">© 2026 Matcha Home. Flexible childcare &amp; household support. Launching in Granite Bay, CA.</p>
@@ -244,6 +242,42 @@ var b=document.querySelector('.menu'),l=document.getElementById('links');
 function setMenu(o){l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'}
 b.onclick=function(){setMenu(!l.classList.contains('open'))};
 l.onclick=function(e){if(e.target.tagName==='A')setMenu(false)};
+
+document.getElementById('refForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const code = document.getElementById('refInput').value.trim().toUpperCase();
+  const msg = document.getElementById('refMsg');
+  const btn = document.getElementById('refBtn');
+
+  if (!code || code.length < 6) {
+    msg.textContent = 'Please enter a valid code (at least 6 characters).';
+    msg.style.color = '#b45309';
+    return;
+  }
+
+  btn.disabled = true;
+  btn.textContent = 'Checking…';
+  msg.textContent = '';
+
+  try {
+    const validFormat = /^[A-Z0-9]{6,12}$/.test(code);
+    if (!validFormat) {
+      msg.textContent = 'Invalid code format.';
+      msg.style.color = '#b45309';
+      return;
+    }
+
+    localStorage.setItem('referral_code', code);
+    msg.textContent = 'Code accepted. Sign up or log in to apply it to your account.';
+    msg.style.color = '#166534';
+  } catch (err) {
+    msg.textContent = 'Could not validate code. Try again.';
+    msg.style.color = '#b45309';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Apply code';
+  }
+});
 </script>
 </body>
 </html>
