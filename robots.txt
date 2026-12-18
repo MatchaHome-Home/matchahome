@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+# When you launch, keep this line so search engines can find your pages:
+Sitemap: https://matchahome-home.github.io/matchahome/sitemap.xml
