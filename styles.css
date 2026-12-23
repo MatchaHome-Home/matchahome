@@ -82,7 +82,7 @@ footer{background:#18211b;color:#d6ddd8;padding:44px 0 32px;font-size:.9rem}
 .fcols{display:grid;gap:28px;grid-template-columns:repeat(3,1fr);margin-bottom:28px}.fcols h4{color:#fff;margin-bottom:.5rem;font-size:.95rem}
 .fcols a{display:block;text-decoration:none;padding:4px 0;color:#9fd4ab}.fine{font-size:.8rem;max-width:84ch;opacity:.85;margin-top:.5rem}
 @media(max-width:900px){.cats{grid-template-columns:repeat(2,1fr)}.steps.five{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:800px){.steps:not(.five) div:after{display:none}.hero-grid,.split{grid-template-columns:1fr;gap:28px}.trio,.steps{grid-template-columns:1fr;gap:26px}.hero-img{order:-1}}
+@media(max-width:800px){.steps:not(.five) div:after{display:none}.hero-grid,.split{grid-template-columns:1fr;gap:28px}.trio,.steps{grid-template-columns:1fr;gap:26px}}
 @media(max-width:700px){.plans{grid-template-columns:1fr}}
 @media(max-width:560px){.cats,.steps.five{grid-template-columns:1fr}.fcols{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -99,3 +99,8 @@ footer{background:#18211b;color:#d6ddd8;padding:44px 0 32px;font-size:.9rem}
 .card{display:flex;flex-direction:column;gap:.4rem;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;text-decoration:none}
 .card:hover{border-color:var(--btn)}.card .meta{margin:0}.card p{color:var(--mute);font-size:.95rem}.read{color:var(--btn);font-weight:600;margin-top:auto;padding-top:.6rem}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.cards{grid-template-columns:1fr}}
+
+.svc .lbl{display:flex;align-items:center;gap:10px}.si{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--soft);color:var(--btn);flex:none}.svc:hover .si,.svc[aria-expanded="true"] .si{background:var(--surface)}
+
+@media(max-width:800px){.hero-img{aspect-ratio:16/10;border-radius:22px}.hero-grid{gap:24px}.hero{padding-top:28px}}
+@media(prefers-color-scheme:dark){.hero-img,.split img{filter:brightness(.82) contrast(1.03)}}
