@@ -59,7 +59,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 .split img{border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}
 .points{list-style:none;padding:0;margin-top:1.4rem;display:grid;gap:1.1rem}.points li{padding-left:34px;position:relative}
 .points li:before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--btn);font-weight:700;display:grid;place-items:center;font-size:.8rem}
-.soft .points li:before{background:var(--surface)}.points b{display:block}.points span{color:var(--mute);font-size:.95rem}
+.soft .points li:before{background:var(--surface)}.points b{display:block}.points li>span{color:var(--mute);font-size:.95rem}
 .callout{background:var(--soft);border-radius:22px;padding:28px}.callout p{color:var(--mute);margin-top:.5rem}
 .plans{display:grid;gap:20px;grid-template-columns:repeat(2,1fr);margin-top:2rem;max-width:760px}
 .plan{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative}.plan.plus{border:2px solid var(--btn)}
@@ -136,7 +136,7 @@ footer{background:#18211b;color:#d6ddd8;padding:44px 0 32px;font-size:.9rem}
 .cmp td.c,.cmp th.c{text-align:center;width:150px}.cmp .y{color:var(--btn);font-weight:700}.cmp .n{color:var(--mute)}
 .cmp.plansx{min-width:560px}.cmp small{display:block;font-weight:400;color:var(--mute);margin-top:2px}
 .cmp thead th.plusc{background:var(--soft);color:var(--ink)}
-.pill{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--btn);color:var(--on-btn);margin-left:6px;vertical-align:middle}
+.pill,.points .pill{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--btn);color:var(--on-btn);margin-left:6px;vertical-align:middle}
 .featgrid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);margin-top:1.8rem}
 .featgrid>div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}.featgrid h3{margin-bottom:.4rem}.featgrid p{color:var(--mute);font-size:.95rem}
 @media(max-width:900px){.featgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.featgrid{grid-template-columns:1fr}}
@@ -148,3 +148,24 @@ footer{background:#18211b;color:#d6ddd8;padding:44px 0 32px;font-size:.9rem}
   .cmp.plansx thead th.c small{font-size:.7rem}
   .cmp.plansx .grp th{padding:10px 12px}
 }
+/* Sample ads (see ads.js). Always labeled Sponsored. */
+.ad{border:1px solid var(--line);background:var(--surface);border-radius:18px;padding:16px 18px;margin:1.6rem 0;display:block}
+.ad .adt{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.ad .adl{font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.ad .ads{font-size:.68rem;font-weight:700;background:var(--soft);color:var(--ink);border-radius:999px;padding:2px 9px}
+.ad .adh{margin:0;font-weight:700;line-height:1.3;color:var(--ink)}
+.ad .adp{margin:.25rem 0 0;font-size:.9rem;color:var(--mute)}
+.ad .adc{display:inline-block;margin-top:.55rem;font-weight:700;font-size:.92rem;color:var(--btn)}
+.ad .adb{display:flex;gap:14px;align-items:flex-start}
+.ad .adimg{flex:0 0 96px;height:78px;border-radius:12px;background:var(--soft);color:var(--btn);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.ad .adav{flex:0 0 56px;height:56px;border-radius:50%;background:var(--soft);color:var(--btn);display:grid;place-items:center;font-size:1.4rem;font-weight:700}
+.ad .adchip{display:inline-block;margin-left:6px;font-size:.7rem;font-weight:700;background:var(--btn);color:var(--on-btn);border-radius:999px;padding:2px 9px;vertical-align:middle}
+.ad .adbd{margin:.5rem 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.ad .adbd span{font-size:.72rem;font-weight:600;background:var(--soft);color:var(--btn);border-radius:999px;padding:2px 9px}
+.ad .adtm{margin:.65rem 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.ad .adtm span{background:var(--btn);color:var(--on-btn);font-size:.85rem;font-weight:700;border-radius:8px;padding:6px 12px}
+.ad.adpro{box-shadow:0 0 0 1px color-mix(in srgb,var(--btn) 35%,transparent)}
+.ad.adbn{text-align:center;background:var(--soft)}
+.ad.adbn .adt{justify-content:center}
+.card.ad{padding:18px;margin:0}
+@media(max-width:520px){.ad .adimg{flex-basis:72px;height:64px}}
