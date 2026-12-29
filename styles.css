@@ -130,3 +130,21 @@ footer{background:#18211b;color:#d6ddd8;padding:44px 0 32px;font-size:.9rem}
 .faqm .chips{display:flex;flex-wrap:wrap;gap:8px}.faqm .chips button{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;font:inherit;font-size:.88rem;color:var(--ink);cursor:pointer}
 .faqm a{color:var(--btn);font-weight:600}.faqf{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}.faqf input{flex:1;font:inherit;font-size:1rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.6rem .9rem}
 .faqf button{background:var(--btn);color:var(--on-btn);border:0;border-radius:999px;padding:.6rem 1rem;font:inherit;font-weight:600;cursor:pointer}
+
+/* v3: features and plans page */
+.cmp .grp th{background:var(--soft);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:10px 16px}
+.cmp td.c,.cmp th.c{text-align:center;width:150px}.cmp .y{color:var(--btn);font-weight:700}.cmp .n{color:var(--mute)}
+.cmp.plansx{min-width:560px}.cmp small{display:block;font-weight:400;color:var(--mute);margin-top:2px}
+.cmp thead th.plusc{background:var(--soft);color:var(--ink)}
+.pill{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--btn);color:var(--on-btn);margin-left:6px;vertical-align:middle}
+.featgrid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);margin-top:1.8rem}
+.featgrid>div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}.featgrid h3{margin-bottom:.4rem}.featgrid p{color:var(--mute);font-size:.95rem}
+@media(max-width:900px){.featgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.featgrid{grid-template-columns:1fr}}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.4rem}.jump a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:600;font-size:.92rem}.jump a:hover{border-color:var(--btn)}
+@media(max-width:640px){
+  .cmp.plansx{min-width:0;font-size:.9rem}
+  .cmp.plansx th,.cmp.plansx td{padding:12px 10px}
+  .cmp.plansx td.c,.cmp.plansx th.c{width:74px;padding:12px 4px;font-size:.85rem}
+  .cmp.plansx thead th.c small{font-size:.7rem}
+  .cmp.plansx .grp th{padding:10px 12px}
+}
